@@ -1,0 +1,98 @@
+{
+  "project_info": {
+    "project_number": "628250294513",
+    "firebase_url": "https://college-app-50efa-default-rtdb.firebaseio.com",
+    "project_id": "college-app-50efa",
+    "storage_bucket": "college-app-50efa.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:628250294513:android:dd6a45cb7821b2c28e1150",
+        "android_client_info": {
+          "package_name": "com.dronacharya.raman.dgiadminapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "628250294513-29o0ioum595p1tbn1j21mjoqdqtil0d4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-KDMrKhtTsoiMUCItoPyjj_SINR6h2uw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "628250294513-29o0ioum595p1tbn1j21mjoqdqtil0d4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:628250294513:android:e13ec707a7d105e98e1150",
+        "android_client_info": {
+          "package_name": "com.omveer.raman.dgiadminapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "628250294513-29o0ioum595p1tbn1j21mjoqdqtil0d4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-KDMrKhtTsoiMUCItoPyjj_SINR6h2uw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "628250294513-29o0ioum595p1tbn1j21mjoqdqtil0d4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:628250294513:android:7a440d64b99a88fa8e1150",
+        "android_client_info": {
+          "package_name": "com.omveer.raman.dronacharyagroupofinstitutions"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "628250294513-29o0ioum595p1tbn1j21mjoqdqtil0d4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-KDMrKhtTsoiMUCItoPyjj_SINR6h2uw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "628250294513-29o0ioum595p1tbn1j21mjoqdqtil0d4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
